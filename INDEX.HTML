@@ -1,0 +1,175 @@
+<!-- HTML -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MoonGlow - Página Estilo Beauty Creations</title>
+  <link rel="stylesheet" href="CSS/styles.css" />
+</head>
+<body>
+  <div class="top-bar">✨ ENVÍO GRATIS EN COMPRAS A PARTIR DE $599 MXN ✨</div>
+
+  <header>
+    <div class="logo">MoonGlow</div>
+    <nav>
+      <a href="NOVEDADES.HTML">Novedades</a>
+      <a href="OJOS.HTML">Ojos</a>
+      <a href="ROSTRO.HTML">Rostro</a>
+      <a href="LABIOS.HTML">Labios</a>
+      <a href="ACCESORIOS.HTML">Accesorios</a>
+      <a href="COLECCIONES.HTML">Colecciones</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+  <div class="carousel">
+    <div class="slide active">
+      <h1>COLECCIÓN FANTASÍA</h1>
+    </div>
+    <div class="slide">
+      <h1>NUEVOS COLORES</h1>
+    </div>
+    <div class="slide">
+      <h1>EDICIÓN LIMITADA</h1>
+    </div>
+    <button class="prev">❮</button>
+    <button class="next">❯</button>
+  </div>
+</section>
+
+  <section class="productos-section">
+    <h2>Nuevos Lanzamientos</h2>
+    <div class="productos-grid">
+      <div class="producto">
+        <img src="IMG/ChatGPT Image 17 nov 2025, 09_34_04 p.m..png" />
+        <p>¡NUEVO!</p>
+
+
+      </div>
+
+      <div class="producto">
+        <img src="IMG/ChatGPT Image 17 nov 2025, 09_54_50 p.m..png" />
+        <p>¡NUEVO!</p>
+       
+
+      </div>
+
+      <div class="producto">
+        <img src="IMG/ChatGPT Image 17 nov 2025, 09_57_15 p.m..png" />
+        <p>¡NUEVO!</p>
+        
+
+      </div>
+    </div>
+  </section>
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    const next = document.querySelector('.next');
+    const prev = document.querySelector('.prev');
+    let index = 0;
+
+    function showSlide(i) {
+      slides.forEach(slide => slide.classList.remove('active'));
+      slides[i].classList.add('active');
+    }
+
+    next.addEventListener('click', () => {
+      index = (index + 1) % slides.length;
+      showSlide(index);
+    });
+
+    prev.addEventListener('click', () => {
+      index = (index - 1 + slides.length) % slides.length;
+      showSlide(index);
+    });
+
+    setInterval(() => {
+      index = (index + 1) % slides.length;
+      showSlide(index);
+    }, 4000);
+  </script>
+</body>
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-columns">
+
+            <div class="footer-col">
+                <h3>TIENDA</h3>
+                <a href="#">Rostro</a>
+                <a href="#">Labios</a>
+                <a href="#">Ojos</a>
+                <a href="#">Cuerpo</a>
+            </div>
+
+            <div class="footer-col">
+                <h3>POLÍTICAS</h3>
+                <a href="#">Política De Envíos</a>
+                <a href="#">Aviso De Privacidad</a>
+                <a href="#">Política De Facturación</a>
+                <a href="#">Términos Y Condiciones</a>
+            </div>
+
+            <div class="footer-col">
+                <h3>APOYO</h3>
+                <a href="#">Rastrea Tu Pedido</a>
+                <a href="#">Contáctanos</a>
+                <a href="#">Tu Cuenta</a>
+            </div>
+
+            <div class="footer-col">
+                <h3>EMPRESA</h3>
+                <a href="#">Nuestra Historia</a>
+                <a href="#">Compras Mayoreo</a>
+                <a href="#">Solicita Tu Factura</a>
+            </div>
+
+            <div class="footer-col">
+                <h3>EVENTO TIKTOK</h3>
+                <a href="#">Super Brand Day Evento</a>
+                <a href="#">Aviso De Privacidad</a>
+                <a href="#">Términos Y Condiciones</a>
+            </div>
+
+            <div class="footer-col social">
+                <h3>SÍGUENOS EN</h3>
+                <div class="icons">
+                    <i>🎵</i>
+                    <i>📸</i>
+                    <i>▶️</i>
+                    <i>📘</i>
+                </div>
+
+                <h3>PREGUNTAS</h3>
+                <p>Lun - Vie En Un Plazo 24 A 48 Horas</p>
+                <p>Servicio@tutienda.com</p>
+
+                <h3>RECIBIR ACTUALIZACIONES</h3>
+
+                <div class="newsletter">
+                    <input type="email" placeholder="Tu Email Aquí">
+                    <button>SUSCRIBIRSE</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="payments">
+            <img src="visa.png" alt="">
+            <img src="mastercard.png" alt="">
+            <img src="amex.png" alt="">
+            <img src="discover.png" alt="">
+            <img src="paypal.png" alt="">
+        </div>
+
+        <div class="footer-bottom">
+            <p>TU MARCA INC</p>
+            <a href="#">Términos & Condiciones</a>
+            <a href="#">Política De Privacidad</a>
+        </div>
+
+    </div>
+</footer>
+
+</html>
